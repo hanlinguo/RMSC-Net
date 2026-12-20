@@ -76,6 +76,4 @@ python main.py --run_mode test --gpu_id 0
 
 To use RANSAC for pose estimation during testing, add `--use_ransac true`.
 
-## Contact
 
-For questions, please contact the corresponding author: Hanlin Guo (hanlin_guo@xmut.edu.cn).
