@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+runs/
+results/
+weights/
+data/*.hdf5
+data/*.h5
+data/*.zip
+*.log
+.DS_Store

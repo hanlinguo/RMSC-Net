@@ -1,0 +1,11 @@
+torch==2.1.2
+numpy==1.26.4
+h5py==3.10.0
+opencv-contrib-python==4.7.0.72
+six==1.16.0
+tqdm==4.64.1
+tensorboardX==2.6.5
+einops==0.7.0
+transformers==4.35.2
+causal-conv1d==1.1.0
+mamba-ssm==1.1.1
